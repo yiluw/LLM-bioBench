@@ -1,4 +1,4 @@
-"""python scripts/01_download.py merfish_brain"""
+"""python scripts/01_download.py <dataset>"""
 
 import sys
 import urllib.request
