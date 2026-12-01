@@ -18,4 +18,4 @@ inspect eval biobench/celltype --model <model>
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT
