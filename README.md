@@ -1,17 +1,15 @@
 # LLM-bioBench
 
-Benchmark for evaluating LLMs on single-cell biology tasks, built on [Inspect](https://inspect.aisi.org.uk/).
-
-> Work in progress: repository skeleton only.
+Benchmark for evaluating LLMs on biological tasks, built on [Inspect](https://inspect.aisi.org.uk/).
 
 ## Layout
 
-- `src/biobench/` – the installable package (what users get via `pip install`)
-- `scripts/` – developer-only tooling to download data, build samples and summarize results
-- `tests/` – tests
-- `results/` – published result summaries
+- `src/biobench/` – the package
+- `scripts/` – to download data, build samples and summarize results
+- `tests/`
+- `results/`
 
-## Usage (planned)
+## Usage
 
 ```bash
 pip install biobench
