@@ -9,7 +9,7 @@ description = "LLM benchmark on single-cell biology tasks, built on Inspect."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-dependencies = ["inspect_ai"]
+dependencies = ["inspect_ai", "anndata", "numpy", "pandas", "scikit-learn"]
 
 [project.entry-points.inspect_ai]
 # Inspect registry entry point (placeholder): tasks get registered via biobench.tasks.

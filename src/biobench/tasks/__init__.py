@@ -1,1 +1,1 @@
-"""Benchmark tasks."""
+from biobench.tasks.celltype import celltype
