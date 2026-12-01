@@ -4,7 +4,7 @@ import anndata as ad
 import pandas as pd
 from inspect_ai import Task, task
 from inspect_ai.dataset import MemoryDataset, Sample
-from inspect_ai.scorer import CORRECT, INCORRECT, Score, metric, scorer
+from inspect_ai.scorer import CORRECT, INCORRECT, SampleScore, Score, metric, scorer
 from inspect_ai.solver import generate
 from sklearn.metrics import f1_score
 
@@ -58,7 +58,7 @@ def build(name, n=5000, min_per_class=20, seed=0):
 
 @metric
 def macro_f1():
-    def compute(scores):
+    def compute(scores: list[SampleScore]):
         return f1_score(
             [s.score.metadata["target"] for s in scores], [s.score.answer for s in scores], average="macro"
         )
@@ -68,7 +68,7 @@ def macro_f1():
 
 @metric
 def weighted_f1():
-    def compute(scores):
+    def compute(scores: list[SampleScore]):
         return f1_score(
             [s.score.metadata["target"] for s in scores], [s.score.answer for s in scores], average="weighted"
         )
