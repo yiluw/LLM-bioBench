@@ -1,7 +1,4 @@
-"""Developer tool: download raw single-cell datasets into data/.
-
-Usage: python scripts/01_download.py merfish_brain
-"""
+"""python scripts/01_download.py merfish_brain"""
 
 import sys
 import urllib.request
