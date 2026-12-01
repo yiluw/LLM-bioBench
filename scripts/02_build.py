@@ -1,1 +1,5 @@
-"""Developer tool: build benchmark samples from downloaded data."""
+import sys
+
+from biobench.tasks.celltype import build
+
+build(sys.argv[1])
