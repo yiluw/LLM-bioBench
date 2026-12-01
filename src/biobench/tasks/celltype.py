@@ -80,7 +80,7 @@ def weighted_f1():
 def exact_class():
     async def score(state, target):
         # the last line counts: some models reason before the label
-        answer = state.output.completion.strip().splitlines()[-1].strip().strip("*.").strip()
+        answer = (state.output.completion.strip().splitlines() or [""])[-1].strip().strip("*.").strip()
         return Score(
             value=CORRECT if answer == target.text else INCORRECT,
             answer=answer,
